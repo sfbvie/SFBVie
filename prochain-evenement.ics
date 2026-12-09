@@ -4,13 +4,13 @@ PRODID:-//SFBVie//sfbvie.fr//FR
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:blog-2026-journee-sfar-inserm-2026@sfbvie.fr
-DTSTAMP:20261126T152944Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Journée SFAR-INSERM 2026
-DESCRIPTION:L'âge physiologique au cœur de la réponse au stress : vers une anesthésie-réanimation de précision — 8 décembre 2026.\n\nhttps://sfbvie.fr/blog/2026/journee-sfar-inserm-2026/
-URL:https://sfbvie.fr/blog/2026/journee-sfar-inserm-2026/
+UID:blog-2026-icfsr-2027@sfbvie.fr
+DTSTAMP:20261209T135247Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270306
+SUMMARY:ICFSR 2027 : Intrinsic Capacity\, Frailty & Sarcopenia Research Conference for Healthy Longevity
+DESCRIPTION:Conférence internationale sur la capacité intrinsèque\, la fragilité\, la sarcopénie et la géroscience\, du 2 au 5 mars 2027 au JW Marriott de Cannes.\n\nhttps://sfbvie.fr/blog/2026/icfsr-2027/
+URL:https://sfbvie.fr/blog/2026/icfsr-2027/
 END:VEVENT
 END:VCALENDAR
 
