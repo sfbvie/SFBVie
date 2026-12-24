@@ -14,4 +14,4 @@ categories: evenements
 
 Elle fait suite, au même endroit, au [meeting « Nucleic Acids, Immunity and Inflammation » des 27 et 28 avril 2027]({{ '/blog/2026/meeting-nucleic-acids-immunity-2027/' | relative_url }}), qui comprend une session SFBVie le 28 avril après-midi.
 
-**Programme à venir.**
+**Programme à venir.** Informations et inscription (jusqu'au 15 avril 2027) : [site de la réunion](https://agemedsfbvie.sciencesconf.org/).
